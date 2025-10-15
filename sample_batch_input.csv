@@ -1,0 +1,4 @@
+koi_period,koi_impact,koi_duration,koi_depth,koi_prad,koi_teq,koi_insol,koi_model_snr,koi_steff,koi_slogg,koi_srad,koi_kepmag,koi_fpflag_nt,koi_fpflag_ss,koi_fpflag_co,koi_fpflag_ec
+3.52474859,0.146,2.95750,615.8,2.26,1769,318.021,35.8,5455,4.467,0.927,15.347,0,0,0,0
+5.21,0.234,3.12,450.2,1.85,1500,250.5,28.3,5200,4.35,0.85,14.2,0,0,0,0
+10.5,0.5,4.2,200.5,1.2,800,50.2,15.5,5800,4.5,1.1,13.5,0,0,0,0
